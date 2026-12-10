@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore o catálogo de aço Gerdau, monte seu carrinho e envie a lista do pedido pelo WhatsApp.">
+    <title>Produtos | Gerdau</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><rect width='48' height='48' rx='10' fill='%230b2a6b'/><path d='M35 16 A13 13 0 1 0 36 31 V23 H24' fill='none' stroke='%23ffc400' stroke-width='5'/></svg>">
+    <script src="catalogo.js" defer></script>
+</head>
+<body class="catalog-page">
+    <header class="header" id="topo">
+        <div class="container header__inner">
+            <a href="index.html" class="logo" aria-label="Gerdau - início">
+                <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="10"/><path d="M35 16 A13 13 0 1 0 36 31 V23 H24"/></svg></span>
+                <span class="logo__text"><strong>Gerdau</strong></span>
+            </a>
+            <nav class="catalog-nav" aria-label="Navegação principal">
+                <a href="index.html">Início</a>
+                <a href="#cart" class="btn btn--yellow">Carrinho <span class="cart-count" data-cart-count>0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="catalog-banner">
+            <div class="container">
+                <h1>Catálogo de produtos</h1>
+                <p>Escolha seus materiais, ajuste as quantidades e envie o pedido pelo WhatsApp.</p>
+            </div>
+        </div>
+
+        <div class="container catalog-layout">
+            <section aria-label="Produtos disponíveis">
+                <div class="filters" role="group" aria-label="Categorias de produtos">
+                    <button type="button" class="filter" data-filter="all" aria-pressed="true">Todos</button>
+                    <button type="button" class="filter" data-filter="estrutura" aria-pressed="false">Estrutura</button>
+                    <button type="button" class="filter" data-filter="telas" aria-pressed="false">Telas</button>
+                    <button type="button" class="filter" data-filter="arames" aria-pressed="false">Arames</button>
+                    <button type="button" class="filter" data-filter="perfis" aria-pressed="false">Perfis e chapas</button>
+                    <button type="button" class="filter" data-filter="barras" aria-pressed="false">Barras</button>
+                </div>
+                <div class="products" id="products"></div>
+                <p class="muted catalog-caption">Imagens ilustrativas.</p>
+                <noscript>Ative o JavaScript para consultar os produtos e montar seu carrinho.</noscript>
+            </section>
+
+            <aside class="cart" id="cart" aria-labelledby="cartTitle">
+                <div class="cart__heading">
+                    <h2 id="cartTitle" tabindex="-1">Seu carrinho</h2>
+                    <span class="cart-count" data-cart-count aria-hidden="true">0</span>
+                </div>
+                <p class="muted" id="cartEmpty">Adicione produtos do catálogo para montar seu pedido.</p>
+                <ul class="cart__items" id="cartItems"></ul>
+                <div class="cart__checkout" id="cartCheckout" hidden>
+                    <p class="muted">Valores, entrega e pagamento são combinados pelo WhatsApp.</p>
+                    <a class="btn btn--yellow btn--block" id="cartWhatsApp">Enviar pedido pelo WhatsApp</a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="catalog-footer">
+        <div class="container">
+            <span>Gerdau · Catálogo de produtos</span>
+            <a href="#topo">Voltar ao topo ↑</a>
+        </div>
+    </footer>
+    <div class="toast" id="cartStatus" role="status"></div>
+</body>
+</html>

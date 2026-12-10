@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerdau | Aço para a sua obra</title>
+    <meta name="description" content="Gerdau — vergalhões, telas, perfis e chapas para obras residenciais, comerciais e industriais. Site demonstrativo com dados fictícios.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><rect width='48' height='48' rx='10' fill='%230b2a6b'/><path d='M35 16 A13 13 0 1 0 36 31 V23 H24' fill='none' stroke='%23ffc400' stroke-width='5'/></svg>">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="topo">
+        <div class="container header__inner">
+            <a href="#topo" class="logo" aria-label="Gerdau - início">
+                <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><rect width="48" height="48" rx="10"/><path d="M35 16 A13 13 0 1 0 36 31 V23 H24"/></svg>
+        </span>
+                <span class="logo__text">
+          <strong>Gerdau</strong>
+          <small>Estrutura que sustenta sonhos</small>
+        </span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Navegação principal">
+                <a href="#servicos">Serviços</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#faq">Dúvidas</a>
+                <a href="produtos.html#cart" class="btn btn--yellow nav__cta">Carrinho <span class="cart-count" data-cart-count>0</span></a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero__grid-bg" aria-hidden="true"></div>
+        <div class="container hero__inner">
+            <div class="hero__content reveal">
+                <span class="tag">Distribuidora de aço para construção</span>
+                <h1>Solução em aço para a sua obra</h1>
+                <p>Peça seu orçamento agora e fale direto com a nossa equipe de especialistas. Entrega programada e preço justo do alicerce à cobertura.</p>
+                <div class="hero__actions">
+                    <a href="#orcamento" class="chevron-btn">
+                        <span class="chevron chevron--r" aria-hidden="true"></span>
+                        <span>Solicite<br>seu orçamento</span>
+                        <span class="chevron chevron--l" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ilustração isométrica original -->
+            <div class="hero__art reveal" aria-hidden="true">
+                <svg viewBox="0 0 600 520" class="iso">
+          <defs>
+            <linearGradient id="gTop" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe8f7"/></linearGradient>
+            <linearGradient id="gBeam" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset=".5" stop-color="#ffc400"/><stop offset="1" stop-color="#d89b00"/></linearGradient>
+            <linearGradient id="gBeamSide" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c98f00"/><stop offset="1" stop-color="#8a6200"/></linearGradient>
+            <linearGradient id="gGlass" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6fa8ff"/><stop offset="1" stop-color="#1f56c9"/></linearGradient>
+          </defs>
+
+          <!-- Plataforma -->
+          <polygon points="300,250 580,390 300,520 20,390" fill="#0a2a66" opacity=".35"/>
+          <polygon points="300,230 570,365 300,500 30,365" fill="url(#gTop)"/>
+          <polygon points="30,365 300,500 300,515 30,380" fill="#b9c7e0"/>
+          <polygon points="570,365 300,500 300,515 570,380" fill="#9fb0d0"/>
+
+          <!-- Ruas -->
+          <polygon points="160,300 440,440 410,455 130,315" fill="#cfd9ec"/>
+          <polygon points="420,290 180,410 150,395 390,275" fill="#cfd9ec"/>
+
+          <!-- Prédio 1 (vidro azul) -->
+          <g class="bld b1">
+            <polygon points="230,290 270,310 270,170 230,150" fill="url(#gGlass)"/>
+            <polygon points="270,310 300,295 300,155 270,170" fill="#173f99"/>
+            <polygon points="230,150 260,135 300,155 270,170" fill="#8fbaff"/>
+            <g stroke="#ffffff" stroke-opacity=".35" stroke-width="1.5">
+              <line x1="230" y1="180" x2="270" y2="200"/><line x1="230" y1="210" x2="270" y2="230"/><line x1="230" y1="240" x2="270" y2="260"/><line x1="230" y1="270" x2="270" y2="290"/>
+            </g>
+          </g>
+
+          <!-- Prédio 2 (branco) -->
+          <g class="bld b2">
+            <polygon points="320,330 360,350 360,240 320,220" fill="#ffffff"/>
+            <polygon points="360,350 395,332 395,222 360,240" fill="#d5def0"/>
+            <polygon points="320,220 355,202 395,222 360,240" fill="#f3f6fc"/>
+            <g stroke="#9db4dd" stroke-width="3">
+              <line x1="328" y1="252" x2="352" y2="264"/><line x1="328" y1="272" x2="352" y2="284"/><line x1="328" y1="292" x2="352" y2="304"/><line x1="328" y1="312" x2="352" y2="324"/>
+            </g>
+          </g>
+
+          <!-- Prédio 3 em construção (estrutura de aço) -->
+          <g class="bld b3" stroke="#ffc400" stroke-width="4" fill="none">
+            <polyline points="410,330 410,230 450,250 450,350"/>
+            <polyline points="450,250 485,232 485,332"/>
+            <polyline points="410,230 445,212 485,232"/>
+            <line x1="410" y1="265" x2="450" y2="285"/><line x1="450" y1="285" x2="485" y2="267"/>
+            <line x1="410" y1="300" x2="450" y2="320"/><line x1="450" y1="320" x2="485" y2="302"/>
+            <line x1="410" y1="230" x2="450" y2="285" stroke-width="2"/><line x1="450" y1="250" x2="410" y2="300" stroke-width="2"/>
+          </g>
+
+          <!-- Guindaste -->
+          <g class="crane" stroke="#ffc400" stroke-width="3" fill="none">
+            <line x1="500" y1="350" x2="500" y2="120"/>
+            <line x1="508" y1="346" x2="508" y2="124"/>
+            <line x1="420" y1="125" x2="560" y2="125"/>
+            <line x1="500" y1="125" x2="504" y2="100"/><line x1="504" y1="100" x2="440" y2="125" stroke-width="1.5"/><line x1="504" y1="100" x2="560" y2="125" stroke-width="1.5"/>
+            <line class="crane__cable" x1="450" y1="125" x2="450" y2="185" stroke="#ffffff" stroke-width="1.5"/>
+          </g>
+          <rect class="crane__load" x="436" y="185" width="28" height="8" fill="url(#gBeam)"/>
+
+          <!-- Vigas de aço em primeiro plano -->
+          <g class="beams">
+            <polygon points="90,380 240,455 270,440 120,365" fill="url(#gBeam)"/>
+            <polygon points="90,380 240,455 240,467 90,392" fill="url(#gBeamSide)"/>
+            <polygon points="110,400 260,475 290,460 140,385" fill="url(#gBeam)" opacity=".95"/>
+            <polygon points="110,400 260,475 260,487 110,412" fill="url(#gBeamSide)"/>
+          </g>
+
+          <!-- Árvores -->
+          <g fill="#1f56c9">
+            <circle cx="170" cy="330" r="10"/><circle cx="190" cy="340" r="8"/><circle cx="520" cy="390" r="10"/><circle cx="540" cy="375" r="8"/>
+          </g>
+        </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- O que fazemos -->
+    <section class="section" id="servicos">
+        <div class="container">
+            <div class="section__head reveal">
+                <span class="eyebrow">Serviços</span>
+                <h2>O que fazemos</h2>
+                <p>Atendemos obras residenciais, comerciais e industriais com material de qualidade e prazo combinado.</p>
+            </div>
+            <div class="cards">
+                <article class="card reveal">
+                    <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M3 21V10l9-6 9 6v11h-6v-6H9v6z"/></svg></div>
+                    <h3>Obras residenciais</h3>
+                    <p>Kits de vergalhão, colunas prontas e telas para casas e sobrados, do baldrame à laje.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M4 21V3h10v4h6v14zM7 6v2h2V6zm4 0v2h2V6zM7 10v2h2v-2zm4 0v2h2v-2zm4 0v2h2v-2zM7 14v2h2v-2zm4 0v2h2v-2zm4 0v2h2v-2z"/></svg></div>
+                    <h3>Obras comerciais</h3>
+                    <p>Perfis estruturais, chapas e corte e dobra sob medida para lojas, galpões e edifícios.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M2 21V11l6 3V11l6 3V6h3l1 15zM18 4h2v2h-2z"/></svg></div>
+                    <h3>Indústria e infraestrutura</h3>
+                    <p>Fornecimento programado em grande volume, com logística dedicada e laudos técnicos.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.1-.4-.4-2.1z"/></svg></div>
+                    <h3>Corte e dobra</h3>
+                    <p>Receba o aço já cortado e dobrado conforme o projeto, reduzindo perdas no canteiro.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section class="section section--light" id="produtos">
+        <div class="container">
+            <div class="section__head reveal">
+                <span class="eyebrow">Catálogo</span>
+                <h2>Nossos produtos</h2>
+                <p>Escolha os materiais da sua obra e envie o pedido pelo WhatsApp.</p>
+            </div>
+            <div class="filters reveal" role="group" aria-label="Categorias de produtos">
+                <button type="button" class="filter" data-filter="all" aria-pressed="true">Todos</button>
+                <button type="button" class="filter" data-filter="estrutura" aria-pressed="false">Estrutura</button>
+                <button type="button" class="filter" data-filter="telas" aria-pressed="false">Telas</button>
+                <button type="button" class="filter" data-filter="arames" aria-pressed="false">Arames</button>
+                <button type="button" class="filter" data-filter="perfis" aria-pressed="false">Perfis e chapas</button>
+                <button type="button" class="filter" data-filter="barras" aria-pressed="false">Barras</button>
+            </div>
+            <div class="products" id="products" data-preview>
+                <!-- gerado via JS -->
+            </div>
+            <div class="product-links">
+                <a href="produtos.html" class="btn btn--yellow">Ver catálogo completo</a>
+                <a href="produtos.html#cart" class="btn product-links__cart">Ver meu carrinho <span class="cart-count" data-cart-count>0</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="section section--blue" id="diferenciais">
+        <div class="container diff">
+            <div class="diff__intro reveal">
+                <span class="eyebrow">Diferenciais</span>
+                <h2>Por que escolher a Gerdau?</h2>
+                <p>Do orçamento à entrega, cuidamos de cada etapa para que a sua obra não pare.</p>
+                <a href="#orcamento" class="btn btn--yellow">Quero um orçamento</a>
+            </div>
+            <ul class="diff__list">
+                <li class="reveal"><span>01</span>
+                    <div>
+                        <h3>Aço certificado</h3>
+                        <p>Materiais em conformidade com as normas técnicas brasileiras.</p>
+                    </div>
+                </li>
+                <li class="reveal"><span>02</span>
+                    <div>
+                        <h3>Entrega programada</h3>
+                        <p>Frota própria e janela de entrega combinada com o seu mestre de obras.</p>
+                    </div>
+                </li>
+                <li class="reveal"><span>03</span>
+                    <div>
+                        <h3>Atendimento técnico</h3>
+                        <p>Engenheiros ajudam a interpretar o projeto e evitar desperdícios.</p>
+                    </div>
+                </li>
+                <li class="reveal"><span>04</span>
+                    <div>
+                        <h3>Condições flexíveis</h3>
+                        <p>Parcelamento facilitado e descontos progressivos por volume.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="section section--light">
+        <div class="container">
+            <div class="section__head reveal center">
+                <span class="eyebrow">Processo</span>
+                <h2>Como funciona</h2>
+                <p>Em quatro passos o aço chega na sua obra.</p>
+            </div>
+            <ol class="steps">
+                <li class="reveal"><span class="steps__n">01</span>
+                    <h3>Monte seu carrinho</h3>
+                    <p>Escolha os produtos e informe as quantidades no catálogo.</p>
+                </li>
+                <li class="reveal"><span class="steps__n">02</span>
+                    <h3>Envie pelo WhatsApp</h3>
+                    <p>Abra a mensagem com a lista do carrinho e envie para o atendimento.</p>
+                </li>
+                <li class="reveal"><span class="steps__n">03</span>
+                    <h3>Combine a compra</h3>
+                    <p>Confirme os valores, o pagamento e a entrega no atendimento.</p>
+                </li>
+                <li class="reveal"><span class="steps__n">04</span>
+                    <h3>Receba na obra</h3>
+                    <p>Entrega conferida e descarregada.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section" id="depoimentos">
+        <div class="container">
+            <div class="section__head reveal center">
+                <span class="eyebrow">Depoimentos</span>
+                <h2>Quem constrói com a gente</h2>
+                <p>Depoimentos fictícios para fins de demonstração.</p>
+            </div>
+            <div class="slider reveal">
+                <div class="slider__track" id="sliderTrack">
+                    <blockquote class="quote">
+                        <p>“Pedi o aço cortado e dobrado e economizei quase uma semana de obra. Entrega no horário certinho.”</p>
+                        <footer><span class="avatar">RM</span>
+                            <div><strong>Rafael M.</strong><small>Construtor · cliente fictício</small></div>
+                        </footer>
+                    </blockquote>
+                    <blockquote class="quote">
+                        <p>“Atendimento técnico excelente. Revisaram a lista de materiais e encontraram itens duplicados.”</p>
+                        <footer><span class="avatar">CS</span>
+                            <div><strong>Carla S.</strong><small>Engenheira civil · cliente fictícia</small></div>
+                        </footer>
+                    </blockquote>
+                    <blockquote class="quote">
+                        <p>“Fornecimento contínuo para o nosso galpão, sem atrasos. Recomendo para obras grandes.”</p>
+                        <footer><span class="avatar">JP</span>
+                            <div><strong>João P.</strong><small>Gestor de obras · cliente fictício</small></div>
+                        </footer>
+                    </blockquote>
+                </div>
+                <div class="slider__dots" id="sliderDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Orçamento -->
+    <section class="section quote-section" id="orcamento" aria-labelledby="quoteTitle">
+        <div class="container quote-form">
+            <div class="quote-form__intro">
+                <h2 id="quoteTitle">Solicite seu orçamento</h2>
+                <p>Preencha os campos e o WhatsApp abre com a sua mensagem pronta.<br>É só enviar.</p>
+            </div>
+            <form class="quote-form__fields" id="quoteForm">
+                <label for="quoteName">Seu nome</label>
+                <input type="text" id="quoteName" name="nome" autocomplete="name" required>
+
+                <label for="quoteCity">Cidade</label>
+                <input type="text" id="quoteCity" name="cidade" autocomplete="address-level2" required>
+
+                <label for="quoteDetails">O que você precisa?</label>
+                <textarea id="quoteDetails" name="pedido" rows="3" placeholder="Ex.: 200 barras de vergalhão 10 mm" required></textarea>
+
+                <button type="submit" class="btn quote-form__submit">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8.9-.3.2-.5 0a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4L9.6 8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2 4.7 4.7 0 0 0 .9 2.5 10.7 10.7 0 0 0 4.1 3.6c1.5.7 2.1.7 2.9.6a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"/></svg>
+                    Enviar pelo WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="container faq">
+            <div class="section__head reveal">
+                <span class="eyebrow">FAQ</span>
+                <h2>Dúvidas frequentes</h2>
+                <p>Não encontrou o que procura? Use o botão “Fale conosco”.</p>
+            </div>
+            <div class="accordion">
+                <details class="reveal">
+                    <summary>Qual o pedido mínimo?</summary>
+                    <p>Não há pedido mínimo para retirada. Para entrega, consulte o valor mínimo da sua região.</p>
+                </details>
+                <details class="reveal">
+                    <summary>Vocês entregam em todo o Brasil?</summary>
+                    <p>Atendemos as principais capitais e regiões metropolitanas (cobertura fictícia).</p>
+                </details>
+                <details class="reveal">
+                    <summary>Como funciona o corte e dobra?</summary>
+                    <p>Você envia o projeto, nossa equipe gera o plano de corte e o aço chega identificado por peça.</p>
+                </details>
+                <details class="reveal">
+                    <summary>Quais formas de pagamento?</summary>
+                    <p>As formas de pagamento e as condições da compra são combinadas pelo WhatsApp.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div>
+                <a href="#topo" class="logo logo--footer">
+                    <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="10"/><path d="M35 16 A13 13 0 1 0 36 31 V23 H24"/></svg></span>
+                    <span class="logo__text"><strong>Gerdau</strong><small>Estrutura que sustenta sonhos</small></span>
+                </a>
+                <p class="muted">Projeto demonstrativo com dados comerciais ilustrativos.</p>
+            </div>
+            <div>
+                <h4>Navegação</h4>
+                <a href="#servicos">Serviços</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#orcamento">Orçamento</a>
+            </div>
+            <div>
+                <h4>Atendimento</h4>
+                <a href="#orcamento" data-whatsapp-contact>Fale pelo WhatsApp</a>
+            </div>
+        </div>
+        <div class="container footer__bottom">
+            <span>© <span id="ano"></span> Gerdau — projeto demonstrativo.</span>
+            <a href="#topo">Voltar ao topo ↑</a>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante -->
+    <button class="float-btn" id="floatBtn" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8.9-.3.2-.5 0a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4L9.6 8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2 4.7 4.7 0 0 0 1 2.5 10.7 10.7 0 0 0 4.1 3.6c1.5.7 2.1.7 2.9.6a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"/></svg>
+    <span>Fale conosco</span>
+  </button>
+
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal__box">
+            <button class="modal__close" id="modalClose" aria-label="Fechar">×</button>
+            <h3 id="modalTitle">Fale conosco</h3>
+            <p>Use o formulário de orçamento para preparar sua mensagem de atendimento no WhatsApp.</p>
+            <a href="#orcamento" class="btn btn--yellow btn--block" id="modalCta">Ir para o orçamento</a>
+        </div>
+    </div>
+
+    <div class="toast" id="cartStatus" role="status"></div>
+    <script src="catalogo.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
